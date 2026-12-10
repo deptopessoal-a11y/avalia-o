@@ -920,6 +920,7 @@
     try {
       const refResultado = await addDoc(collection(db, 'resultados'), {
         nome: nomeColaborador,
+        colaboradorId: chaveColaborador,
         provaId: provaAtiva.id,
         tituloProva: provaAtiva.titulo,
         perguntas: perguntasRespondidas,
@@ -981,6 +982,7 @@
     try {
       await addDoc(collection(db, 'avaliacoes_curso'), {
         nome: nomeColaborador,
+        colaboradorId: chaveColaborador,
         provaId: provaAtiva.id,
         tituloProva: provaAtiva.titulo,
         resultadoId: cursoResultadoIdAtual,
